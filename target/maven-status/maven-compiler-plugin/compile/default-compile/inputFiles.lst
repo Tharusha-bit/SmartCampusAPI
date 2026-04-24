@@ -1,0 +1,16 @@
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\api\SensorResource.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\JakartaRestConfiguration.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\models\Room.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\api\RoomResource.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\exceptions\GlobalExceptionMapper.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\exceptions\RoomNotEmptyException.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\models\Sensor.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\models\SensorReading.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\com\mycompany\smartcampusapi\resources\JakartaEE8Resource.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\exceptions\LinkedResourceNotFoundException.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\exceptions\SensorUnavailableException.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\api\DiscoveryResource.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\models\DataStore.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\api\SmartCampusApplication.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\api\SensorReadingResource.java
+D:\Client server Architecture\CourseWork\SmartCampusAPI\src\main\java\filters\LoggingFilter.java
